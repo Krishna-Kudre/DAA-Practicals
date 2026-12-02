@@ -64,3 +64,35 @@ BFS: Visits nodes level by level and uses a queue.DFS: Goes as deep as possible 
 
 **Conclusion:**
 BFS and DFS are important graph traversal algorithms. BFS is useful for level-wise traversal and shortest paths in unweighted graphs, while DFS is useful for exploring paths and solving problems involving backtracking.
+
+**Practical 9. Implement prim’s algorithm.**
+
+**Summary:**
+Prim’s algorithm repeatedly adds the cheapest edge that connects a selected vertex to an unselected one.
+
+**Conclusion:** 
+The program finds a minimum spanning tree and prints its total cost.
+
+**Practical 10. Implement Kruskal’s algorithm.**
+
+**Summary:** 
+Kruskal’s algorithm chooses edges from the lowest weight upward, skipping any edge that would create a cycle.
+
+**Conclusion:** 
+The program builds a minimum spanning tree with the smallest possible total edge weight.
+
+**Practical 11. Write a program for Floyd-Warshal algorithm**
+
+**Summary:** 
+Floyd–Warshall checks whether going through an intermediate vertex gives a shorter path.
+
+**Conclusion:** 
+The program finds the shortest paths between all pairs of vertices.
+
+**Practical 12. Write a program for travelling salesman problem**
+
+**Summary:** 
+The program tries every possible round trip and compares their total distances.
+
+**Conclusion:**
+It finds the shortest tour for the example graph. This method is best for a small number of cities because the number of tours grows quickly.
